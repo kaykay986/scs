@@ -22,9 +22,9 @@
 # ---------------------------------------------------------------------------
 
 APPS = [
-    {"id": "drone_control_theory", "label": "Drone Control Theory",
-     "description": "Control theory with a flying drone",
-     "app": "drone_control_theory"},
+{"id": "mvc_basics", "label": "MVC Basics",
+     "description": "Code illustration of Model View Controller pattern",
+     "app": "mvc_basics"},
     {"id": "fourier_ear_lab", "label": "Fourier Ear Lab",
      "description": "Hear how the ear does a Fourier transform",
      "app": "fourier_ear_lab"},
@@ -69,7 +69,7 @@ THEME_CONFIG = {
 }
 
 # Default loaded app. Must be one of the ids in APPS above.
-DEFAULT_APP = "drone_control_theory"
+DEFAULT_APP = "mvc_basics"
 
 HOME_TITLE = "SCS Home"
 
